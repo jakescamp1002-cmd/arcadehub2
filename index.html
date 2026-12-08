@@ -1,0 +1,138 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d19">
+  <meta name="description" content="ArcadeHub - Explore a collection of 150 games.">
+  <title>ArcadeHub - Game Center</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#">
+    <span class="brand-icon">🎮</span>
+    Arcade<span>Hub</span>
+  </a>
+
+  <nav class="navigation">
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#favorites">Favorites</a>
+  </nav>
+
+  <button class="share-top" id="shareButton">↗ Share</button>
+</header>
+
+<main id="home">
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">✦ WELCOME TO ARCADEHUB</div>
+      <h1>Play something<br><span>awesome.</span></h1>
+      <p>
+        Discover arcade classics, racing challenges,
+        puzzles, sports, and much more.
+      </p>
+      <a href="#games" class="primary-button">Explore games →</a>
+    </div>
+
+    <div class="hero-art">
+      <div class="floating-game game-one">👾</div>
+      <div class="floating-game game-two">🏎️</div>
+      <div class="floating-game game-three">🎯</div>
+      <div class="floating-game game-four">🧩</div>
+      <div class="hero-circle">🎮</div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div><strong id="gameCount">150</strong><span>Games</span></div>
+    <div><strong>8+</strong><span>Categories</span></div>
+    <div><strong id="favoriteCount">0</strong><span>Favorites</span></div>
+  </section>
+
+  <section class="section" id="games">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">THE COLLECTION</div>
+        <h2>Explore games</h2>
+      </div>
+      <span class="result-count" id="resultCount">150 games</span>
+    </div>
+
+    <div class="search-wrapper">
+      <span>⌕</span>
+      <input
+        type="search"
+        id="search"
+        placeholder="Search games..."
+        autocomplete="off"
+      >
+      <kbd>SEARCH</kbd>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="filter active" data-category="All">All games</button>
+      <button class="filter" data-category="Arcade">🕹 Arcade</button>
+      <button class="filter" data-category="Racing">🏎 Racing</button>
+      <button class="filter" data-category="Sports">🏈 Sports</button>
+      <button class="filter" data-category="Puzzle">🧩 Puzzle</button>
+      <button class="filter" data-category="Platformer">🏃 Platformer</button>
+      <button class="filter" data-category="Horror">👻 Horror</button>
+      <button class="filter" data-category="Strategy">♟ Strategy</button>
+      <button class="filter" data-category="Multiplayer">🌎 Multiplayer</button>
+      <button class="filter" data-category="Simulation">🏪 Simulation</button>
+    </div>
+
+    <div class="game-grid" id="gameList"></div>
+    <p class="empty-state" id="emptyState" hidden>
+      No games found. Try a different search.
+    </p>
+  </section>
+
+  <section class="section favorites-section" id="favorites">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">YOUR COLLECTION</div>
+        <h2>♥ Favorite games</h2>
+      </div>
+    </div>
+    <div class="game-grid" id="favoriteList"></div>
+    <p class="empty-state" id="favoriteEmpty">
+      You haven't saved any favorites yet. Tap the heart on a game!
+    </p>
+  </section>
+
+  <section class="community">
+    <div>
+      <div class="eyebrow">SHARE THE FUN</div>
+      <h2>Enjoying ArcadeHub?</h2>
+      <p>Share the game directory with friends.</p>
+    </div>
+    <button class="primary-button" id="communityShare">
+      Share ArcadeHub ↗
+    </button>
+  </section>
+
+</main>
+
+<footer>
+  <a class="brand" href="#">🎮 Arcade<span>Hub</span></a>
+  <p>Made for fun. Play responsibly.</p>
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#favorites">Favorites</a>
+  </div>
+  <small>© 2026 ArcadeHub. Independent game directory.</small>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
